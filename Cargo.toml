@@ -35,7 +35,7 @@ unicode-width = "0.2"
 # Shell-like word splitting for shellcheck/pyflakes command lines (counterpart of mattn/go-shellwords).
 shellwords = "1"
 # Standard 5-field cron parsing for `schedule` events (counterpart of robfig/cron).
-croner = "4"
+croner = "5"
 # Date/time arithmetic for computing the interval between the next cron fire times. croner's
 # `find_next_occurrence` needs a `CronDateTime` type and only its chrono/jiff backends implement
 # that trait; chrono is already compiled as croner's default backend, so this adds no new build.
