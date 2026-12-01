@@ -16,7 +16,7 @@ path = "src/lib.rs"
 
 [dependencies]
 # YAML 1.2 parser exposing a position-aware node tree (counterpart of go.yaml.in/yaml/v4).
-saphyr = "0.3"
+saphyr = "0.4"
 # Low-level YAML event stream. `parse` builds a Go-style node tree from these events so it can
 # preserve source positions, scalar tags/styles, anchors, aliases and duplicate mapping keys
 # (which the higher-level `saphyr::Yaml` mapping would silently deduplicate).
