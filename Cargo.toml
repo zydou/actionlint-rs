@@ -20,7 +20,7 @@ saphyr = "0.3"
 # Low-level YAML event stream. `parse` builds a Go-style node tree from these events so it can
 # preserve source positions, scalar tags/styles, anchors, aliases and duplicate mapping keys
 # (which the higher-level `saphyr::Yaml` mapping would silently deduplicate).
-saphyr-parser = "0.3"
+saphyr-parser = "0.4"
 # Golang template syntax for the --format option (counterpart of text/template).
 # This is a vendored copy of gtmpl 0.7.1 (see vendor/gtmpl/) patched to support Go's `=`
 # variable-reassignment operator, which the SARIF format template relies on. Upstream 0.7.1
